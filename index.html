@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>שקט בכיס - סיון | ליווי כלכלי למשפחות</title>
+    <style>
+        :root {
+            --primary-blue: #2a9d8f; /* הצבע הטורקיז מהלוגו */
+            --soft-bg: #f4f9f9;
+            --text-dark: #264653;
+            --accent-green: #e9c46a;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--soft-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: white;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .hero {
+            padding: 60px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #ffffff 0%, #d1f2eb 100%);
+        }
+
+        h1 { font-size: 2.5rem; color: var(--primary-blue); margin-bottom: 10px; }
+        h2 { font-size: 1.5rem; font-weight: normal; margin-top: 0; }
+
+        .container { max-width: 800px; margin: auto; padding: 20px; }
+
+        .pain-points {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin: -40px auto 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .services { grid-template-columns: 1fr; }
+        }
+
+        .service-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            border-right: 5px solid var(--primary-blue);
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: var(--primary-blue);
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-top: 30px;
+            transition: transform 0.2s;
+        }
+
+        .cta-button:hover { transform: scale(1.05); }
+
+        footer {
+            background: var(--text-dark);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 50px;
+        }
+
+        .contact-link { color: white; text-decoration: none; display: block; margin: 10px 0; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div style="font-weight: bold; font-size: 1.2rem; color: var(--primary-blue);">שקט בכיס.</div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>מתעלמים מהמינוס כי לא יודעים איך לצאת ממנו?</h1>
+            <h2>הגיע הזמן להפסיק לנחש ולהתחיל לשלוט בכסף שלכם.</h2>
+            <a href="https://wa.me/972523992895" class="cta-button">בואו נעשה סדר בכיס!</a>
+        </div>
+    </section>
+
+    <div class="container">
+        <section class="pain-points">
+            <h3>מרגישים שהכסף בורח לכם בין האצבעות?</h3>
+            <p>משפחות צעירות רבות חיות בתחושת עומס תמידית. בין המשכנתא, הגנים והקניות - קל מאוד לאבד שליטה. סיון כאן כדי להחזיר לכם את השקט.</p>
+        </section>
+
+        <section>
+            <h3 style="text-align: center;">איך הליווי האישי יעזור לכם?</h3>
+            <div class="services">
+                <div class="service-card">
+                    <strong>עושים סדר בבלגן</strong>
+                    <p>מיפוי מדויק של ההכנסות וההוצאות בלי מילים מסובכות.</p>
+                </div>
+                <div class="service-card">
+                    <strong>מורידים את מפלס הלחץ</strong>
+                    <p>תוכנית עבודה פשוטה וברורה שנותנת אוויר לנשימה.</p>
+                </div>
+                <div class="service-card">
+                    <strong>החלטות חכמות</strong>
+                    <p>כלים לקבלת החלטות כלכליות ממקום שקול ומושכל.</p>
+                </div>
+                <div class="service-card">
+                    <strong>ליווי בגובה העיניים</strong>
+                    <p>אני כאן איתכם, צעד אחר צעד, עד שתהיו בשליטה מלאה.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+            <h3>מוכנים להתחיל פרק חדש ורגוע?</h3>
+            <p>סיון - ליווי אישי 1:1 לשליטה כלכלית</p>
+            <a href="tel:0523992895" class="contact-link">📞 טלפון: 052-3992895</a>
+            <a href="mailto:sivanozeir22@gmail.com" class="contact-link">📧 מייל: sivanozeir22@gmail.com</a>
+            <a href="https://wa.me/972523992895" class="cta-button" style="background: #25D366;">דברו איתי בווטסאפ</a>
+        </div>
+    </footer>
+
+</body>
+</html>
